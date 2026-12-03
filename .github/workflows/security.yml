@@ -7,7 +7,7 @@ on:
       - develop
       - main
   schedule:
-    - cron: "0 9 * * 1"
+    - cron: 0 9 * * 1
 
 permissions:
   contents: read
@@ -25,4 +25,4 @@ jobs:
           severity: HIGH,CRITICAL
           ignore-unfixed: true
           skip-dirs: node_modules
-          exit-code: "0"
+          exit-code: 0
